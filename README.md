@@ -15,7 +15,7 @@ This project uses a regression-based ML model to estimate flight prices. It invo
 - **Language:** Python
 - **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
 - **UI:** Streamlit
-- **Model:** Random Forest Regressor
+- **Model:** XGB Regressor
 
 ---
 
